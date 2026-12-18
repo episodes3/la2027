@@ -1,10 +1,11 @@
-# Atlanta Trip Note 2026
-GitHub Pages용 정적 사이트입니다.
+# LA Trip Note · 2027
 
-## 배포
-1. 이 폴더의 index.html, style.css, app.js를 GitHub 저장소 루트에 업로드합니다.
-2. GitHub → Settings → Pages → Deploy from a branch → main / root 선택.
-3. 생성된 Pages URL로 접속합니다.
+애틀랜타 출장 사이트를 바탕으로 만든 LA 출장용 기본 템플릿입니다.
 
-## 저장 방식
-메모, 체크리스트, 구성안 노트는 현재 브라우저 localStorage에 저장됩니다. 같은 브라우저/기기에서는 새로고침해도 유지됩니다. 여러 기기 동기화가 필요하면 Supabase 연동이 필요합니다.
+- 출장 기간: 2027년 1월 10일(일)–24일(일)
+- 촬영일: 1월 11일(월), 13일(수), 15일(금), 17일(일), 19일(화), 21일(목)
+- 나머지 촬영 내용과 출장 정보는 사이트에서 직접 추가하세요.
+
+SCHEDULE에서 날짜를 선택해 일정 제목과 항목을 추가·수정·삭제할 수 있습니다. 메모, 체크리스트, 항공·숙소·이동 정보, 구성안 노트도 편집됩니다. 변경 사항은 현재 브라우저에 자동 저장됩니다. 다른 기기와 자동 공유되지는 않습니다.
+
+GitHub Pages에 올릴 때는 index.html, style.css, app.js를 저장소 루트에 올리고 Settings → Pages에서 브랜치와 root 폴더를 선택하세요.
